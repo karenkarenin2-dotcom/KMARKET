@@ -1,9 +1,9 @@
 {
   "eu": {
-    "verdict": "avoid",
+    "verdict": "wait",
     "deep_bottom": false,
     "events_notified": [],
     "stale_reminded": "2026-12-29"
   },
-  "_updated": "2027-01-01T12:29:57.705136+00:00"
+  "_updated": "2027-01-01T20:46:11.285358+00:00"
 }
